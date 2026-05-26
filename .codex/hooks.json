@@ -1,0 +1,46 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/nikhilkashyap/miniconda3/bin/python -m interview.hooks.codex_hook user_prompt"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/nikhilkashyap/miniconda3/bin/python -m interview.hooks.codex_hook pre"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/nikhilkashyap/miniconda3/bin/python -m interview.hooks.codex_hook post"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/Users/nikhilkashyap/miniconda3/bin/python -m interview.hooks.codex_hook stop"
+          }
+        ]
+      }
+    ]
+  }
+}
